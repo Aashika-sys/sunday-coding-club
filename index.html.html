@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sunday Coding Club in Kovilpappakudi, Madurai. Beginner-friendly coding and Python classes for children aged 10–15. Learn, Code, Create.">
+<title>Sunday Coding Club | Learn • Code • Create</title>
+<style>
+:root{--navy:#14213d;--blue:#2457d6;--cyan:#c9f2f0;--yellow:#ffd166;--ink:#182235;--muted:#657187;--paper:#f7f9fc;--white:#fff;--line:#e4e9f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;color:var(--navy);font-size:18px;line-height:1.1}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:21px}
+nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700;color:#3f4a5e}
+nav a:hover{color:var(--blue)}.nav-cta,.btn{background:var(--blue);color:#fff;padding:12px 19px;border-radius:999px;font-weight:800;display:inline-flex;justify-content:center;align-items:center;border:0;cursor:pointer}
+.menu{display:none}
+.hero{padding:76px 0 68px;background:radial-gradient(circle at 85% 20%,#d8f7f1 0,transparent 28%),linear-gradient(135deg,#eef4ff,#fff 60%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.eyebrow{display:inline-block;background:#e3edff;color:#214db7;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-.045em;color:var(--navy);margin:18px 0}
+h1 span{color:var(--blue)}.lead{font-size:18px;color:#536078;max-width:590px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn.secondary{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.hero-card{background:var(--navy);color:#fff;padding:30px;border-radius:28px;box-shadow:0 24px 60px #14213d24;transform:rotate(1deg)}
+.code-top{display:flex;gap:7px;margin-bottom:24px}.dot{height:9px;width:9px;border-radius:50%;background:#ff7b72}.dot:nth-child(2){background:#ffd166}.dot:nth-child(3){background:#69d5b0}
+.code{font:15px/2.1 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dce8ff}.code .green{color:#8ce3bd}.code .yellow{color:#ffd166}
+.sticker{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:900;padding:9px 13px;border-radius:12px;margin-top:17px;transform:rotate(-3deg)}
+.quick{margin-top:-22px;position:relative}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:18px;box-shadow:0 12px 36px #14213d12;padding:22px;gap:18px}
+.quick-item{display:flex;align-items:center;gap:12px}.quick-icon{width:42px;height:42px;border-radius:13px;background:#edf3ff;display:grid;place-items:center;font-size:20px}.quick b{display:block;color:var(--navy)}.quick small{color:var(--muted)}
+section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,42px);line-height:1.15;color:var(--navy);margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 24px #14213d08}.card-icon{font-size:28px;width:54px;height:54px;background:#eef4ff;border-radius:16px;display:grid;place-items:center}.card h3{color:var(--navy);margin:16px 0 7px}.card p{color:var(--muted);margin:0;font-size:15px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-panel{background:var(--cyan);padding:34px;border-radius:26px}.about-panel h3{font-size:28px;color:var(--navy);line-height:1.2;margin:0 0 12px}.checklist{padding:0;list-style:none}.checklist li{margin:11px 0}.checklist li:before{content:"✓";font-weight:900;color:var(--blue);margin-right:10px}
+.details{background:var(--navy);color:#fff}.details .section-head h2{color:#fff}.details .section-head p{color:#cbd5e7}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.detail{padding:24px;border:1px solid #ffffff2b;border-radius:18px;background:#ffffff0c}.detail span{font-size:24px}.detail b{display:block;margin-top:8px}.detail small{color:#cbd5e7}
+.admission-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}.admission-copy{background:#eaf0ff;border-radius:24px;padding:30px}.admission-copy h2{color:var(--navy);font-size:34px;line-height:1.15;margin-top:0}.admission-copy p{color:#536078}.form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 12px 35px #14213d0b}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800;color:#354158}input,select,textarea{font:inherit;border:1px solid #d9e0eb;border-radius:11px;padding:12px 13px;width:100%;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #a9c0ff;border-color:var(--blue)}textarea{min-height:95px;resize:vertical}.submit{grid-column:1/-1;width:100%;font-size:16px;padding:14px}.form-note{grid-column:1/-1;font-size:12px;color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}.contact-card h3{color:var(--navy);margin-top:0}.contact-link{color:var(--blue);font-weight:800;word-break:break-word}.map-link{display:inline-block;margin-top:14px;color:var(--blue);font-weight:800}
+footer{background:#101b32;color:#dce5f5;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff}.foot small{color:#aab7ce}
+@media(max-width:800px){nav{display:none}.menu{display:block}.hero-grid,.about-grid,.admission-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:52px 0}.hero-card{transform:none}.cards{grid-template-columns:1fr 1fr}.detail-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:1fr}.quick{margin-top:16px}section{padding:58px 0}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}form{grid-template-columns:1fr}.field.full,.submit,.form-note{grid-column:auto}.form-card{padding:20px}.nav{min-height:66px}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">⌘</span><span>SUNDAY CODING CLUB<br><small style="font-size:10px;letter-spacing:.13em;color:#657187">LEARN • CODE • CREATE</small></span></a>
+  <nav><a href="#about">About</a><a href="#classes">Classes</a><a href="#details">Class Details</a><a href="#location">Location</a><a href="#admission">Admissions</a></nav>
+  <a class="nav-cta" href="#admission">Apply Now ↗</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Admissions open · First batch</span>
+   <h1>Big ideas begin with <span>small lines of code.</span></h1>
+   <p class="lead">A friendly place for children aged 10–15 to explore computers, learn Python and create their own little games and coding projects.</p>
+   <div class="actions"><a class="btn" href="#admission">Apply for a class</a><a class="btn secondary" href="#classes">Explore classes</a></div>
+  </div>
+  <div class="hero-card">
+   <div class="code-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+   <div class="code"><span class="green"># Let's make something!</span><br><span class="yellow">name</span> = "Future Coder"<br><span class="yellow">print</span>("Hello, " + name)<br><br><span class="green"># Learn. Try. Create.</span><br><span class="yellow">for</span> idea <span class="yellow">in</span> your_mind:<br>&nbsp;&nbsp;build(idea)</div>
+   <span class="sticker">Your coding journey starts here ✨</span>
+  </div>
+ </div>
+</section>
+<div class="wrap quick"><div class="quick-grid">
+ <div class="quick-item"><span class="quick-icon">👧</span><div><b>Age 10–15</b><small>Beginner-friendly learning</small></div></div>
+ <div class="quick-item"><span class="quick-icon">📅</span><div><b>Every Sunday</b><small>10:00 AM – 1:00 PM</small></div></div>
+ <div class="quick-item"><span class="quick-icon">📍</span><div><b>Madurai</b><small>Kovilpappakudi</small></div></div>
+</div></div>
+<section id="about">
+ <div class="wrap about-grid">
+  <div><span class="eyebrow">About the club</span><h2 style="font-size:40px;line-height:1.15;color:var(--navy)">Coding should feel fun, simple and exciting.</h2>
+   <p style="color:var(--muted)">Welcome to Sunday Coding Club! I help children understand computers and coding step by step, in a simple and enjoyable way. Children get to practise what they learn and explore their own ideas through small projects.</p>
+   <p style="color:var(--muted)">No previous coding experience is needed. Beginners are welcome!</p>
+  </div>
+  <div class="about-panel"><h3>A little learning today. Big possibilities tomorrow.</h3><p>Our aim is to help children become curious, confident and creative problem-solvers.</p>
+   <ul class="checklist"><li>Simple explanations and guided practice</li><li>Learning by doing, not just watching</li><li>Small games and mini-projects</li><li>Support for complete beginners</li></ul>
+  </div>
+ </div>
+</section>
+<section id="classes" style="background:#fff">
+ <div class="wrap"><div class="section-head"><span class="eyebrow">What children can learn</span><h2>Explore. Practise. Create.</h2><p>Start with the basics and gradually turn ideas into working programs.</p></div>
+  <div class="cards">
+   <article class="card"><span class="card-icon">💻</span><h3>Computer Fundamentals</h3><p>Understand computers, their parts and how we use them in everyday life.</p></article>
+   <article class="card"><span class="card-icon">🐍</span><h3>Python for Beginners</h3><p>Learn simple Python concepts, write code and understand how programs work.</p></article>
+   <article class="card"><span class="card-icon">🧩</span><h3>Basic Coding Concepts</h3><p>Explore instructions, sequences, conditions and logical thinking.</p></article>
+   <article class="card"><span class="card-icon">🎮</span><h3>Game Creation</h3><p>Try building small games and make learning interactive and enjoyable.</p></article>
+   <article class="card"><span class="card-icon">🚀</span><h3>Fun Coding Projects</h3><p>Use what you learn to create simple projects of your own.</p></article>
+   <article class="card"><span class="card-icon">🧠</span><h3>Logic & Problem Solving</h3><p>Break problems into steps and develop creative ways to solve them.</p></article>
+  </div>
+ </div>
+</section>
+<section id="details" class="details">
+ <div class="wrap"><div class="section-head"><span class="eyebrow" style="background:#ffffff1c;color:#fff">Plan your visit</span><h2>Class details</h2><p>A simple Sunday learning routine for young beginners.</p></div>
+  <div class="detail-grid">
+   <div class="detail"><span>🧒</span><b>For ages 10–15</b><small>Children who are curious about computers and coding.</small></div>
+   <div class="detail"><span>🗓️</span><b>Every Sunday</b><small>10:00 AM – 1:00 PM</small></div>
+   <div class="detail"><span>📍</span><b>In-person classes</b><small>At Sunday Coding Club, Kovilpappakudi, Madurai.</small></div>
+  </div>
+ </div>
+</section>
+<section id="admission">
+ <div class="wrap admission-grid">
+  <div class="admission-copy"><span class="eyebrow">First batch admissions</span><h2>Ready to get started?</h2><p>Parents can fill in this short form. When you submit, WhatsApp will open with the admission details ready to send to Sunday Coding Club.</p><p><strong>Have a question?</strong><br>Call or WhatsApp <a class="contact-link" href="https://wa.me/918778289390">+91 87782 89390</a>.</p></div>
+  <div class="form-card">
+   <h3 style="margin-top:0;color:var(--navy)">Student admission enquiry</h3>
+   <form id="admissionForm">
+    <div class="field"><label for="parent">Parent / Guardian name *</label><input id="parent" name="parent" required placeholder="Your name"></div>
+    <div class="field"><label for="student">Student name *</label><input id="student" name="student" required placeholder="Child's name"></div>
+    <div class="field"><label for="age">Student age *</label><select id="age" name="age" required><option value="">Select age</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option></select></div>
+    <div class="field"><label for="phone">Parent mobile number *</label><input id="phone" name="phone" type="tel" required pattern="[0-9 +()-]{10,16}" placeholder="Your contact number"></div>
+    <div class="field full"><label for="interest">What is your child interested in?</label><select id="interest" name="interest"><option value="Beginner coding">Beginner coding</option><option value="Python programming">Python programming</option><option value="Creating games">Creating games</option><option value="Computer basics">Computer basics</option><option value="Not sure yet">Not sure yet</option></select></div>
+    <div class="field full"><label for="message">Message (optional)</label><textarea id="message" name="message" placeholder="Any questions or details you would like to share?"></textarea></div>
+    <button class="btn submit" type="submit">Send admission enquiry on WhatsApp ↗</button>
+    <p class="form-note">Your form details are not stored on this website. They will be added to a WhatsApp message for you to send.</p>
+   </form>
+  </div>
+ </div>
+</section>
+<section id="location" style="background:#fff">
+ <div class="wrap"><div class="section-head"><span class="eyebrow">Find us</span><h2>Visit Sunday Coding Club</h2><p>In-person classes are held at our location in Madurai.</p></div>
+  <div class="contact-grid">
+   <div class="contact-card"><h3>📍 Class location</h3><p>Veerana Street,<br>Kovilpappakudi, Madurai,<br>Tamil Nadu, India.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Veerana+Street+Kovilpappakudi+Madurai" target="_blank" rel="noopener">Open location in Google Maps ↗</a></div>
+   <div class="contact-card"><h3>💬 Contact & enquiries</h3><p>For admissions and class-related questions, contact us on WhatsApp or phone.</p><p><a class="contact-link" href="tel:+918778289390">+91 87782 89390</a></p><a class="btn" href="https://wa.me/918778289390?text=Hi%2C%20I%20would%20like%20to%20know%20about%20Sunday%20Coding%20Club." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><div><strong>SUNDAY CODING CLUB</strong><br><small>Learn • Code • Create</small></div><small>© 2026 Sunday Coding Club · Madurai</small></div></footer>
+<script>
+document.getElementById('admissionForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ const get = id => document.getElementById(id).value.trim();
+ const message = [
+  'Hello Sunday Coding Club! I would like to enquire about admission.',
+  '',
+  'Parent / Guardian: ' + get('parent'),
+  'Student name: ' + get('student'),
+  'Student age: ' + get('age'),
+  'Parent mobile: ' + get('phone'),
+  'Interested in: ' + get('interest'),
+  'Message: ' + (get('message') || 'Not provided')
+ ].join('\n');
+ window.open('https://wa.me/918778289390?text=' + encodeURIComponent(message), '_blank');
+});
+</script>
+</body>
+</html>
